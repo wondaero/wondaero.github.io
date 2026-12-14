@@ -106,7 +106,7 @@ footer {border-top:1px solid #282639; padding:24px 0; color:#9895ac; font-size:1
  footer {font-size:11px}
 }
 @media(prefers-reduced-motion:no-preference){
- .hero:before {animation:drift 15s ease-in-out infinite alternate}
+ .hero:before {translate:0 var(--sky-offset, 0px); animation:drift 15s ease-in-out infinite alternate}
  h1 {animation:appear .6s ease-out}
  .grid a {animation:appear .35s ease-out backwards}
  @keyframes drift {to {transform:scale(1.035)}}

@@ -121,3 +121,28 @@
     emit(e.clientX, e.clientY, card?.style.getPropertyValue('--accent') || colors[Math.floor(Math.random()*colors.length)], 1);
   });
 })();
+
+// Once the header leaves the viewport, offset 70% of the hero's travel.
+(() => {
+  const hero = document.querySelector('.hero');
+  const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+  let pending = false;
+
+  function updateSky() {
+    pending = false;
+    const {top, height} = hero.getBoundingClientRect();
+    const distance = Math.min(height, Math.max(0, -top));
+    hero.style.setProperty('--sky-offset', distance * 0.7 + 'px');
+  }
+
+  function scheduleSky() {
+    if (pending || !motion.matches) return;
+    pending = true;
+    requestAnimationFrame(updateSky);
+  }
+
+  addEventListener('scroll', scheduleSky, {passive:true});
+  addEventListener('resize', scheduleSky);
+  motion.addEventListener('change', scheduleSky);
+  scheduleSky();
+})();
