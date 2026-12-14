@@ -113,3 +113,40 @@ footer {border-top:1px solid #282639; padding:24px 0; color:#9895ac; font-size:1
  @keyframes appear {from {opacity:0; translate:0 10px}}
 }
 @media(prefers-reduced-motion:reduce){.grid a {transition:none}}
+
+.pixel-fx {
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:10;
+}
+@media (prefers-reduced-motion:no-preference) {
+  .grid a {position:relative}
+  .grid a::before {
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:1;
+    pointer-events:none;
+    background:linear-gradient(115deg,transparent 38%,#ffffff55 49%,transparent 60%);
+    transform:translateX(-110%);
+  }
+  .grid a:is(:hover,:focus-visible)::before {animation:shine .65s ease-out}
+  @keyframes shine {to {transform:translateX(110%)}}
+  .grid a:is(:hover,:focus-visible) {
+    box-shadow:0 0 22px color-mix(in srgb,var(--accent) 38%,transparent);
+  }
+  .grid a:active {scale:.96}
+  .hero h1:hover {filter:drop-shadow(0 5px #523694) drop-shadow(0 0 16px #55ffda99)}
+  .hero {cursor:crosshair}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .grid a:hover {
+    transform:perspective(800px) translateY(-6px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .grid a:is(:hover,:focus-visible) {transform:none}
+}
