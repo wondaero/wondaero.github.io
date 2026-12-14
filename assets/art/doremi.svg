@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 72" width="128" height="72" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#241538"/>
+      <stop offset="1" stop-color="#6b2d4a"/>
+    </linearGradient>
+    <path id="star" d="M0 -2h1v2h2v1H1v2H0V1h-2V0h2Z"/>
+  </defs>
+  <rect width="128" height="72" fill="url(#sky)"/>
+  <g fill="#ffd49b">
+    <use href="#star" x="20" y="18"/><use href="#star" x="106" y="16"/>
+    <use href="#star" x="14" y="44"/><use href="#star" x="112" y="46"/>
+    <use href="#star" x="30" y="60"/><use href="#star" x="98" y="61"/>
+  </g>
+  <!-- shadow -->
+  <ellipse cx="64" cy="63" rx="34" ry="2" fill="#180d26"/>
+  <!-- piano body outline -->
+  <path fill="#140c21" d="M30 33h68v26H30Z"/>
+  <!-- piano top wood trim -->
+  <path fill="#f27a1a" d="M33 35h62v4H33Z"/>
+  <path fill="#ffb463" d="M33 35h62v2H33Z"/>
+  <!-- white keys (7 keys) -->
+  <g fill="#fff8ec">
+    <rect x="33" y="39" width="8" height="17"/>
+    <rect x="42" y="39" width="8" height="17"/>
+    <rect x="51" y="39" width="8" height="17"/>
+    <rect x="60" y="39" width="8" height="17"/>
+    <rect x="69" y="39" width="8" height="17"/>
+    <rect x="78" y="39" width="8" height="17"/>
+    <rect x="87" y="39" width="8" height="17"/>
+  </g>
+  <!-- white key bottom shade -->
+  <g fill="#e5d5c3">
+    <rect x="33" y="54" width="8" height="2"/>
+    <rect x="42" y="54" width="8" height="2"/>
+    <rect x="51" y="54" width="8" height="2"/>
+    <rect x="60" y="54" width="8" height="2"/>
+    <rect x="69" y="54" width="8" height="2"/>
+    <rect x="78" y="54" width="8" height="2"/>
+    <rect x="87" y="54" width="8" height="2"/>
+  </g>
+  <!-- active key highlight -->
+  <rect x="60" y="39" width="8" height="17" fill="#ffd28a"/>
+  <rect x="60" y="54" width="8" height="2" fill="#f27a1a"/>
+  <!-- black keys -->
+  <g fill="#1d142b">
+    <rect x="39" y="39" width="5" height="10"/>
+    <rect x="48" y="39" width="5" height="10"/>
+    <rect x="66" y="39" width="5" height="10"/>
+    <rect x="75" y="39" width="5" height="10"/>
+    <rect x="84" y="39" width="5" height="10"/>
+  </g>
+  <!-- floating eighth note (beamed pair) -->
+  <path fill="#140c21" d="M51 11h19v13h-3v5h-6v-5h3v-7h-7v8h-6v-5h3v-9Z"/>
+  <path fill="#ff9f5a" d="M53 12h15v3H53Z"/>
+  <rect x="53" y="15" width="2" height="9" fill="#ff9f5a"/>
+  <rect x="66" y="15" width="2" height="9" fill="#ff9f5a"/>
+  <rect x="49" y="21" width="6" height="4" fill="#ffd463"/>
+  <rect x="62" y="23" width="6" height="4" fill="#ffd463"/>
+  <!-- small accent note -->
+  <rect x="78" y="15" width="2" height="8" fill="#ff9f5a"/>
+  <rect x="80" y="15" width="3" height="2" fill="#ff9f5a"/>
+  <rect x="75" y="21" width="5" height="3" fill="#ffd463"/>
+</svg>
