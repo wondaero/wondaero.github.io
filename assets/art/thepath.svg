@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 72" width="128" height="72" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#12204e"/>
+      <stop offset="1" stop-color="#147b95"/>
+    </linearGradient>
+    <path id="star" d="M0 -2h1v2h2v1H1v2H0V1h-2V0h2Z"/>
+  </defs>
+  <rect width="128" height="72" fill="url(#sky)"/>
+  <g fill="#9bffef">
+    <use href="#star" x="25" y="22"/><use href="#star" x="96" y="14"/>
+    <use href="#star" x="17" y="42"/><use href="#star" x="104" y="47"/>
+    <use href="#star" x="34" y="55"/><use href="#star" x="85" y="60"/>
+  </g>
+  <ellipse cx="64" cy="63" rx="25" ry="2" fill="#12204e"/>
+  <path fill="#0f102b" d="M36 15h23v3h4v3h26v3h3v31h-3v3H39v-3h-3Z"/>
+  <path fill="#139ead" d="M39 18h18v3h4v3h26v30H39Z"/>
+  <path fill="#6fffea" d="M39 29h50v26H39Z"/>
+  <path fill="#fffdd7" d="M39 29h50v3H39Z"/>
+  <path fill="#21c5ca" d="M39 51h50v4H39Z"/>
+  <path fill="#152046" d="M68 24h10v17h2v10H66V41h2Z"/>
+  <path fill="#ffca63" d="M69 24h4v3h-4zm4 3h4v3h-4zm-4 3h4v3h-4zm4 3h4v3h-4zm-4 3h4v3h-4zm0 7h8v6h-8Z"/>
+  <path fill="#152046" d="M71 45h4v2h-4Z"/>
+</svg>
