@@ -1,34 +1,64 @@
-<!DOCTYPE html>
-<html class="h100p">
-	<head>
-		<title>Ro's page</title>
-		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-		<link rel="stylesheet" href="./assets/css/normalize.css" />
-		<link rel="stylesheet" href="./assets/css/style.css" />
-		<meta charset="UTF-8">
-	</head>
-	<body>
-		<header><h1>Ro's page</h1></header>
-		<main>
-			<fieldset class="normal-field">
-				<legend>일반</legend>
-				<ol>
-					<li><a href="/daily-bible">Daily-Bible</a></li>
-				</ol>
-	
-			</fieldset>
-			<fieldset>
-				<legend>로 게임즈</legend>
-				<ol>
-					<!-- <li><div><a href="/doremi">도레미</a><span class="mark1">공사중</span></div></li> -->
-					<li><div><a href="/game.rps">가위바위보</a></div></li>
-					<li><div><a href="/game.fta">Find Them All</a></div></li>
-					<li><div><a href="/game.calc">연산군</a></div></li>
-				</ol>
-	
-			</fieldset>
-		</main>
-		<script>
-		</script>
-	</body>
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ro's Page — Wondaero</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/home.js"></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="./"><svg width="30" height="26" viewBox="0 0 18 16" fill="currentColor" aria-hidden="true"><path d="M0 0h18v16H0z"/><path fill="#101122" d="M2 2h2v2H2zm4 0h2v2H6zM2 6h14v8H2z"/><path d="M4 8h6v2H4zm0 3h9v1H4z"/></svg> Wondaero</a>
+    <button id="sound" aria-pressed="false" aria-label="효과음"><span>▂▅▇▃</span> SOUND <b>OFF</b></button>
+    <a class="github" href="https://github.com/wondaero">GitHub ↗</a>
+  </div></header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">★ &nbsp; WONDAERO</div>
+        <h1><img src="assets/art/title.png" alt="Ro's Page"></h1>
+        <p>직접 만든 프로젝트를 모아둔 공간입니다.</p>
+        <a class="browse" href="#projects">프로젝트 보기 ↓</a>
+      </div>
+    </section>
+    <section class="wrap collection" id="projects">
+      <div class="bar">
+        <h2>프로젝트 <small aria-live="polite">06</small></h2>
+        <div class="filters" aria-label="프로젝트 종류" role="group">
+          <button data-filter="all" aria-pressed="true">전체</button>
+          <button data-filter="game" aria-pressed="false">게임</button>
+          <button data-filter="app" aria-pressed="false">앱</button>
+        </div>
+      </div>
+      <div class="grid">
+        <a data-type="app" href="https://biew.vercel.app" style="--accent:#66ddff">
+          <img src="assets/art/biew.png" alt="">
+          <div><em>APP</em><h3>Biew</h3></div>
+        </a>
+        <a data-type="app" href="https://lent-eight.vercel.app" style="--accent:#c59aff">
+          <img src="assets/art/lent.png" alt="">
+          <div><em>APP</em><h3>Lent</h3></div>
+        </a>
+        <a data-type="app" href="/onday/" style="--accent:#ff99b2">
+          <img src="assets/art/onday.png" alt="">
+          <div><em>APP</em><h3>Onday</h3></div>
+        </a>
+        <a data-type="game" href="https://game-defense-six.vercel.app" style="--accent:#71ffc0">
+          <img src="assets/art/slime.png" alt="">
+          <div><em>GAME</em><h3>디펜슬라임</h3></div>
+        </a>
+        <a data-type="app" href="/worship-guide/" style="--accent:#ffe080">
+          <img src="assets/art/guide.png" alt="">
+          <div><em>APP</em><span class="status">진행 중</span><h3>Worship Guide</h3></div>
+        </a>
+        <a data-type="app" href="/daily-bible/" style="--accent:#ffc578">
+          <img src="assets/art/bible.png" alt="">
+          <div><em>APP</em><h3>Daily Bible</h3></div>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">© Wondaero <a href="csat-privacy.html">기억력 평가 영역 개인정보처리방침</a></footer>
+</body>
 </html>
